@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate | Student Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>📚 StudyMate</h2>
+        <p>Your personal study companion</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h1>Hello, Student! 👋</h1>
+            <p>Make today productive. One task at a time.</p>
+            <h3 id="date"></h3>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <h2 id="total">0</h2>
+                <p>Total Tasks</p>
+            </div>
+            <div class="card">
+                <h2 id="completed">0</h2>
+                <p>Completed</p>
+            </div>
+            <div class="card">
+                <h2 id="remaining">0</h2>
+                <p>Remaining</p>
+            </div>
+        </section>
+
+        <section class="planner">
+            <h2>My Study Tasks ✏️</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput"
+                    placeholder="Enter your study task...">
+                <button onclick="addTask()">Add Task +</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <div class="progress">
+                <p>Study Progress</p>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+                <p id="progressText">0% completed</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for students | StudyMate © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
